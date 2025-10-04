@@ -1,0 +1,65 @@
+/* Reset */
+body, h1, h2, h3, p, ul {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: var(--bg, #f9f9f9);
+  color: var(--text, #333);
+  transition: background 0.3s, color 0.3s;
+  padding-bottom: 50px;
+}
+header {
+  background: #0077ff;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+  margin-bottom: 10px;
+}
+header nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+header nav a:hover {
+  text-decoration: underline;
+}
+main {
+  width: 80%;
+  margin: 20px auto;
+}
+h2 {
+  margin: 20px 0 10px;
+  color: #0077ff;
+}
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 10px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: scale(1.02);
+}
+.skills {
+  list-style: none;
+}
+.skills li {
+  padding: 5px 0;
+}
+footer {
+  text-align: center;
+  background: #0077ff;
+  color: white;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
